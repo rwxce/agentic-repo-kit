@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents and skills for your repo, written once · agentic-repo-kit</title>
+<meta name="description" content="A skill for coding agents. It proposes the agents and skills your repository needs, and writes them once with rulesync for Claude Code, Codex CLI, Cursor and OpenCode.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agents and skills for your repo, written once">
+<meta property="og:description" content="A skill for coding agents. It proposes the agents and skills your repository needs, and writes them once with rulesync for Claude Code, Codex CLI, Cursor and OpenCode.">
+<meta property="og:url" content="https://rwxce.github.io/agentic-repo-kit/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://rwxce.github.io/agentic-repo-kit/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Agents and skills for your repo, written once">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rwxce.github.io/agentic-repo-kit/">
+<link rel="alternate" hreflang="en" href="https://rwxce.github.io/agentic-repo-kit/">
+<link rel="alternate" hreflang="ca" href="https://rwxce.github.io/agentic-repo-kit/ca/">
+<link rel="alternate" hreflang="es" href="https://rwxce.github.io/agentic-repo-kit/es/">
+<link rel="alternate" hreflang="x-default" href="https://rwxce.github.io/agentic-repo-kit/">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&amp;display=swap">
+<link rel="stylesheet" href="assets/tokens.css">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body id="top">
+<header class="bar">
+<nav aria-label="Main">
+<a class="brand" href="#top"><img src="assets/logo.svg" width="28" height="28" alt=""><span>agentic-repo-kit</span></a>
+<div class="links"><a href="#why">Why</a><a href="#how">How it works</a><a href="#what">What it proposes</a><a href="#install">Install</a></div>
+<div class="langs" role="group" aria-label="Language"><a href="./" hreflang="en" lang="en" aria-current="page">EN</a><a href="ca/" hreflang="ca" lang="ca">CA</a><a href="es/" hreflang="es" lang="es">ES</a></div>
+<a class="gh" href="https://github.com/rwxce/agentic-repo-kit">GitHub</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="wrap two">
+<div class="intro">
+<p class="kicker">/repo-agents</p>
+<h1>Agents and skills for your repo, <em>written once</em></h1>
+<p class="lead">It looks at your code, proposes the agents and skills that make sense there, and waits for your “go”. Then rulesync turns them into the files of each tool you use.</p>
+<p class="actions"><button type="button" class="cta" data-copy data-done="Copied">Copy the install line</button><a class="second" href="https://github.com/rwxce/agentic-repo-kit">View on GitHub</a></p>
+</div>
+<figure class="chat">
+<figcaption>Example conversation</figcaption>
+<ol>
+<li class="you">/repo-agents</li>
+<li class="agent">I found a booking app: payments, a guest area and a CLAUDE.md from March. You use Claude Code and Codex. What do agents keep getting wrong here?</li>
+<li class="you">They forget to check who owns the booking.</li>
+<li class="agent">I propose:</li>
+<li class="row"><code>diff-reviewer</code><span>access is checked by hand in 6 places</span><code class="src">src/api/bookings.ts:41</code></li>
+<li class="row"><code>plan-feature</code><span>3 modules read the same table</span><code class="src">src/db/schema.ts:12</code></li>
+<li class="row"><code>CLAUDE.md</code><span>stays; 2 commands no longer exist</span><code class="src">CLAUDE.md:18</code></li>
+<li class="agent">Nothing is written yet. Go?</li>
+<li class="you">go</li>
+</ol>
+</figure>
+</div>
+</section>
+<section id="why" class="field">
+<div class="wrap">
+<p class="kicker">The problem</p>
+<h2>Each tool wants its own files. <em>They end up disagreeing.</em></h2>
+<p class="lead">CLAUDE.md, AGENTS.md, .cursor, .codex: the same rules, copied by hand, until one is out of date. And a long list of agents taken from somewhere else costs context in every task without helping yours.</p>
+</div>
+</section>
+<section id="how">
+<div class="wrap">
+<p class="kicker">How it works</p>
+<h2>Nothing is written until <em>you say go</em></h2>
+<ol class="steps"><li><h3>Look and ask</h3><p>It reads the repository without changing anything. Then it asks which tools you use and what agents keep getting wrong.</p></li><li><h3>Propose</h3><p>One table: what, which file or line justifies it, and what happens to the agent files you already have. No evidence, no agent.</p></li><li><h3>Write and check</h3><p>After your “go”, it writes one source in .rulesync/, generates the files of each tool, and checks that what you had is still there.</p></li></ol>
+</div>
+</section>
+<section id="what" class="soft">
+<div class="wrap">
+<p class="kicker">What it proposes</p>
+<h2>Only what <em>your code asks for</em></h2>
+<div class="lists"><div><h3>Agents</h3><ul><li><code>implementer</code><span>for an area with its own rules</span></li><li><code>ui-router</code><span>for the interface, with design skills</span></li><li><code>diff-reviewer</code><span>for access, money and personal data</span></li><li><code>plan-reviewer</code><span>for features that touch several areas</span></li><li><code>api-reference</code><span>for a framework that models get wrong</span></li></ul></div><div><h3>Skills</h3><ul><li><code>plan-feature</code><span>plan before code</span></li><li><code>interview-me</code><span>find out what you really want</span></li><li><code>debugging</code><span>the cause before the fix</span></li><li><code>pr-review</code><span>review the real diff</span></li><li><code>pr-scope</code><span>one pull request, one subject</span></li><li><code>verify-integration</code><span>see it work for real</span></li><li><code>integrate-before-build</code><span>use it or build it</span></li><li><code>changelog-entry</code><span>release notes for users</span></li><li><code>reflect</code><span>learn from your corrections</span></li></ul></div></div>
+<p>An empty repository gets three things: the root rule, plan-feature and reflect. The rest waits until the code asks for it.</p>
+</div>
+</section>
+<section id="install">
+<div class="wrap">
+<p class="kicker">Install</p>
+<h2>Paste one line <em>into your agent</em></h2>
+<p class="prompt" id="prompt">Install the repo-agents skill by following https://github.com/rwxce/agentic-repo-kit/blob/main/INSTALL.md</p>
+<p class="actions"><button type="button" class="cta" data-copy data-done="Copied">Copy the install line</button></p>
+<p>It copies one folder and runs no script. Then open your repository and type /repo-agents.</p>
+<div class="faq"><details><summary>Will it overwrite my CLAUDE.md?</summary><p>Not without your yes. The files you already have go into the proposal, with what happens to each one. It asks you to commit them first, so that you can always go back.</p></details><details><summary>Do I need rulesync?</summary><p>Only if two or more tools read the files. With a single tool it offers to write that tool’s own files. rulesync is a separate project, and it is installed only if you agree.</p></details><details><summary>Does it set up hooks, tests or CI?</summary><p>No. This kit does two things: it proposes agents and skills, and it writes them once.</p></details></div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap"><p>MIT License. Two skills are adapted from addyosmani/agent-skills (MIT). Not affiliated with rulesync or with the tools it names.</p><p><a href="https://github.com/rwxce/agentic-repo-kit/blob/main/THIRD_PARTY.md">Credits</a><a href="https://github.com/rwxce/agentic-repo-kit">GitHub</a></p></div>
+</footer>
+<script src="assets/copy.js"></script>
+</body>
+</html>

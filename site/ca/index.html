@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agents i skills per al teu repo, escrits un sol cop · agentic-repo-kit</title>
+<meta name="description" content="Una skill per a agents de codi. Proposa els agents i les skills que necessita el teu repositori i els escriu un sol cop amb rulesync per a Claude Code, Codex CLI, Cursor i OpenCode.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agents i skills per al teu repo, escrits un sol cop">
+<meta property="og:description" content="Una skill per a agents de codi. Proposa els agents i les skills que necessita el teu repositori i els escriu un sol cop amb rulesync per a Claude Code, Codex CLI, Cursor i OpenCode.">
+<meta property="og:url" content="https://rwxce.github.io/agentic-repo-kit/ca/">
+<meta property="og:locale" content="ca_ES">
+<meta property="og:image" content="https://rwxce.github.io/agentic-repo-kit/ca/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Agents i skills per al teu repo, escrits un sol cop">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rwxce.github.io/agentic-repo-kit/ca/">
+<link rel="alternate" hreflang="en" href="https://rwxce.github.io/agentic-repo-kit/">
+<link rel="alternate" hreflang="ca" href="https://rwxce.github.io/agentic-repo-kit/ca/">
+<link rel="alternate" hreflang="es" href="https://rwxce.github.io/agentic-repo-kit/es/">
+<link rel="alternate" hreflang="x-default" href="https://rwxce.github.io/agentic-repo-kit/">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&amp;display=swap">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+<header class="bar">
+<nav aria-label="Principal">
+<a class="brand" href="#top"><img src="../assets/logo.svg" width="28" height="28" alt=""><span>agentic-repo-kit</span></a>
+<div class="links"><a href="#why">Per què</a><a href="#how">Com funciona</a><a href="#what">Què proposa</a><a href="#install">Instal·lació</a></div>
+<div class="langs" role="group" aria-label="Idioma"><a href="../" hreflang="en" lang="en">EN</a><a href="../ca/" hreflang="ca" lang="ca" aria-current="page">CA</a><a href="../es/" hreflang="es" lang="es">ES</a></div>
+<a class="gh" href="https://github.com/rwxce/agentic-repo-kit">GitHub</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="wrap two">
+<div class="intro">
+<p class="kicker">/repo-agents</p>
+<h1>Agents i skills per al teu repo, <em>escrits un sol cop</em></h1>
+<p class="lead">Mira el teu codi, proposa els agents i les skills que hi tenen sentit i espera el teu «endavant». Després, rulesync en fa els fitxers de cada eina que fas servir.</p>
+<p class="actions"><button type="button" class="cta" data-copy data-done="Copiat">Copia la línia d’instal·lació</button><a class="second" href="https://github.com/rwxce/agentic-repo-kit">Veure a GitHub</a></p>
+</div>
+<figure class="chat">
+<figcaption>Conversa d’exemple</figcaption>
+<ol>
+<li class="you">/repo-agents</li>
+<li class="agent">He trobat una app de reserves: pagaments, una zona de clients i un CLAUDE.md del març. Fas servir Claude Code i Codex. En què s’equivoquen sovint els agents?</li>
+<li class="you">S’obliden de comprovar de qui és la reserva.</li>
+<li class="agent">Proposo:</li>
+<li class="row"><code>diff-reviewer</code><span>l’accés es comprova a mà en 6 llocs</span><code class="src">src/api/bookings.ts:41</code></li>
+<li class="row"><code>plan-feature</code><span>3 mòduls llegeixen la mateixa taula</span><code class="src">src/db/schema.ts:12</code></li>
+<li class="row"><code>CLAUDE.md</code><span>es queda; 2 ordres ja no existeixen</span><code class="src">CLAUDE.md:18</code></li>
+<li class="agent">Encara no he escrit res. Endavant?</li>
+<li class="you">endavant</li>
+</ol>
+</figure>
+</div>
+</section>
+<section id="why" class="field">
+<div class="wrap">
+<p class="kicker">El problema</p>
+<h2>Cada eina vol els seus fitxers. <em>I acaben dient coses diferents.</em></h2>
+<p class="lead">CLAUDE.md, AGENTS.md, .cursor, .codex: les mateixes regles, copiades a mà, fins que una queda antiga. I una llista llarga d’agents agafada d’un altre lloc gasta context a cada tasca sense ajudar la teva.</p>
+</div>
+</section>
+<section id="how">
+<div class="wrap">
+<p class="kicker">Com funciona</p>
+<h2>No escriu res fins que <em>dius endavant</em></h2>
+<ol class="steps"><li><h3>Mira i pregunta</h3><p>Llegeix el repositori sense canviar res. Després pregunta quines eines fas servir i en què s’equivoquen sovint els agents.</p></li><li><h3>Proposa</h3><p>Una sola taula: què, quin fitxer o línia ho justifica i què passa amb els fitxers d’agents que ja tens. Sense prova, no hi ha agent.</p></li><li><h3>Escriu i comprova</h3><p>Quan dius «endavant», escriu una sola font a .rulesync/, genera els fitxers de cada eina i comprova que el que tenies continua allà.</p></li></ol>
+</div>
+</section>
+<section id="what" class="soft">
+<div class="wrap">
+<p class="kicker">Què proposa</p>
+<h2>Només el que <em>demana el teu codi</em></h2>
+<div class="lists"><div><h3>Agents</h3><ul><li><code>implementer</code><span>per a una àrea amb regles pròpies</span></li><li><code>ui-router</code><span>per a la interfície, amb skills de disseny</span></li><li><code>diff-reviewer</code><span>per a accessos, diners i dades personals</span></li><li><code>plan-reviewer</code><span>per a funcions que toquen diverses àrees</span></li><li><code>api-reference</code><span>per a un framework que els models confonen</span></li></ul></div><div><h3>Skills</h3><ul><li><code>plan-feature</code><span>planificar abans de programar</span></li><li><code>interview-me</code><span>saber què vols de debò</span></li><li><code>debugging</code><span>la causa abans que l’arranjament</span></li><li><code>pr-review</code><span>revisar el canvi real</span></li><li><code>pr-scope</code><span>una pull request, un sol tema</span></li><li><code>verify-integration</code><span>veure que funciona de debò</span></li><li><code>integrate-before-build</code><span>fer-ho servir o construir-ho</span></li><li><code>changelog-entry</code><span>novetats per als usuaris</span></li><li><code>reflect</code><span>aprendre de les teves correccions</span></li></ul></div></div>
+<p>Un repositori buit rep tres coses: la regla arrel, plan-feature i reflect. La resta espera que el codi ho demani.</p>
+</div>
+</section>
+<section id="install">
+<div class="wrap">
+<p class="kicker">Instal·lació</p>
+<h2>Enganxa una línia <em>al teu agent</em></h2>
+<p class="prompt" id="prompt">Instal·la la skill repo-agents seguint https://github.com/rwxce/agentic-repo-kit/blob/main/INSTALL.md</p>
+<p class="actions"><button type="button" class="cta" data-copy data-done="Copiat">Copia la línia d’instal·lació</button></p>
+<p>Copia una carpeta i no executa cap script. Després, obre el teu repositori i escriu /repo-agents.</p>
+<div class="faq"><details><summary>Em sobreescriurà el CLAUDE.md?</summary><p>No sense el teu sí. Els fitxers que ja tens surten a la proposta, amb què passa amb cadascun. Abans et demana que en facis un commit, perquè sempre puguis tornar enrere.</p></details><details><summary>Necessito rulesync?</summary><p>Només si dues eines o més llegeixen els fitxers. Amb una sola eina, t’ofereix escriure’n els fitxers propis. rulesync és un projecte a part i només s’instal·la si hi estàs d’acord.</p></details><details><summary>Configura hooks, tests o CI?</summary><p>No. Aquest kit fa dues coses: proposa agents i skills, i els escriu un sol cop.</p></details></div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap"><p>Llicència MIT. Dues skills són adaptades d’addyosmani/agent-skills (MIT). Sense relació amb rulesync ni amb les eines que esmenta.</p><p><a href="https://github.com/rwxce/agentic-repo-kit/blob/main/THIRD_PARTY.md">Crèdits</a><a href="https://github.com/rwxce/agentic-repo-kit">GitHub</a></p></div>
+</footer>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

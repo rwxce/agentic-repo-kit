@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agentes y skills para tu repo, escritos una sola vez · agentic-repo-kit</title>
+<meta name="description" content="Una skill para agentes de código. Propone los agentes y las skills que necesita tu repositorio y los escribe una sola vez con rulesync para Claude Code, Codex CLI, Cursor y OpenCode.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Agentes y skills para tu repo, escritos una sola vez">
+<meta property="og:description" content="Una skill para agentes de código. Propone los agentes y las skills que necesita tu repositorio y los escribe una sola vez con rulesync para Claude Code, Codex CLI, Cursor y OpenCode.">
+<meta property="og:url" content="https://rwxce.github.io/agentic-repo-kit/es/">
+<meta property="og:locale" content="es_ES">
+<meta property="og:image" content="https://rwxce.github.io/agentic-repo-kit/es/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Agentes y skills para tu repo, escritos una sola vez">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://rwxce.github.io/agentic-repo-kit/es/">
+<link rel="alternate" hreflang="en" href="https://rwxce.github.io/agentic-repo-kit/">
+<link rel="alternate" hreflang="ca" href="https://rwxce.github.io/agentic-repo-kit/ca/">
+<link rel="alternate" hreflang="es" href="https://rwxce.github.io/agentic-repo-kit/es/">
+<link rel="alternate" hreflang="x-default" href="https://rwxce.github.io/agentic-repo-kit/">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&amp;display=swap">
+<link rel="stylesheet" href="../assets/tokens.css">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body id="top">
+<header class="bar">
+<nav aria-label="Principal">
+<a class="brand" href="#top"><img src="../assets/logo.svg" width="28" height="28" alt=""><span>agentic-repo-kit</span></a>
+<div class="links"><a href="#why">Por qué</a><a href="#how">Cómo funciona</a><a href="#what">Qué propone</a><a href="#install">Instalación</a></div>
+<div class="langs" role="group" aria-label="Idioma"><a href="../" hreflang="en" lang="en">EN</a><a href="../ca/" hreflang="ca" lang="ca">CA</a><a href="../es/" hreflang="es" lang="es" aria-current="page">ES</a></div>
+<a class="gh" href="https://github.com/rwxce/agentic-repo-kit">GitHub</a>
+</nav>
+</header>
+<main>
+<section class="hero">
+<div class="wrap two">
+<div class="intro">
+<p class="kicker">/repo-agents</p>
+<h1>Agentes y skills para tu repo, <em>escritos una sola vez</em></h1>
+<p class="lead">Mira tu código, propone los agentes y las skills que tienen sentido ahí y espera tu «adelante». Después, rulesync crea los archivos de cada herramienta que usas.</p>
+<p class="actions"><button type="button" class="cta" data-copy data-done="Copiado">Copia la línea de instalación</button><a class="second" href="https://github.com/rwxce/agentic-repo-kit">Ver en GitHub</a></p>
+</div>
+<figure class="chat">
+<figcaption>Conversación de ejemplo</figcaption>
+<ol>
+<li class="you">/repo-agents</li>
+<li class="agent">He encontrado una app de reservas: pagos, una zona de clientes y un CLAUDE.md de marzo. Usas Claude Code y Codex. ¿En qué se equivocan a menudo los agentes?</li>
+<li class="you">Se olvidan de comprobar de quién es la reserva.</li>
+<li class="agent">Propongo:</li>
+<li class="row"><code>diff-reviewer</code><span>el acceso se comprueba a mano en 6 sitios</span><code class="src">src/api/bookings.ts:41</code></li>
+<li class="row"><code>plan-feature</code><span>3 módulos leen la misma tabla</span><code class="src">src/db/schema.ts:12</code></li>
+<li class="row"><code>CLAUDE.md</code><span>se queda; 2 comandos ya no existen</span><code class="src">CLAUDE.md:18</code></li>
+<li class="agent">Todavía no he escrito nada. ¿Adelante?</li>
+<li class="you">adelante</li>
+</ol>
+</figure>
+</div>
+</section>
+<section id="why" class="field">
+<div class="wrap">
+<p class="kicker">El problema</p>
+<h2>Cada herramienta quiere sus archivos. <em>Y acaban diciendo cosas distintas.</em></h2>
+<p class="lead">CLAUDE.md, AGENTS.md, .cursor, .codex: las mismas reglas, copiadas a mano, hasta que una se queda antigua. Y una lista larga de agentes sacada de otro sitio gasta contexto en cada tarea sin ayudar a la tuya.</p>
+</div>
+</section>
+<section id="how">
+<div class="wrap">
+<p class="kicker">Cómo funciona</p>
+<h2>No escribe nada hasta que <em>dices adelante</em></h2>
+<ol class="steps"><li><h3>Mira y pregunta</h3><p>Lee el repositorio sin cambiar nada. Después pregunta qué herramientas usas y en qué se equivocan a menudo los agentes.</p></li><li><h3>Propone</h3><p>Una sola tabla: qué, qué archivo o línea lo justifica y qué pasa con los archivos de agentes que ya tienes. Sin prueba, no hay agente.</p></li><li><h3>Escribe y comprueba</h3><p>Cuando dices «adelante», escribe una sola fuente en .rulesync/, genera los archivos de cada herramienta y comprueba que lo que tenías sigue ahí.</p></li></ol>
+</div>
+</section>
+<section id="what" class="soft">
+<div class="wrap">
+<p class="kicker">Qué propone</p>
+<h2>Solo lo que <em>pide tu código</em></h2>
+<div class="lists"><div><h3>Agentes</h3><ul><li><code>implementer</code><span>para un área con reglas propias</span></li><li><code>ui-router</code><span>para la interfaz, con skills de diseño</span></li><li><code>diff-reviewer</code><span>para accesos, dinero y datos personales</span></li><li><code>plan-reviewer</code><span>para funciones que tocan varias áreas</span></li><li><code>api-reference</code><span>para un framework que los modelos confunden</span></li></ul></div><div><h3>Skills</h3><ul><li><code>plan-feature</code><span>planificar antes de programar</span></li><li><code>interview-me</code><span>saber qué quieres de verdad</span></li><li><code>debugging</code><span>la causa antes que el arreglo</span></li><li><code>pr-review</code><span>revisar el cambio real</span></li><li><code>pr-scope</code><span>una pull request, un solo tema</span></li><li><code>verify-integration</code><span>ver que funciona de verdad</span></li><li><code>integrate-before-build</code><span>usarlo o construirlo</span></li><li><code>changelog-entry</code><span>novedades para los usuarios</span></li><li><code>reflect</code><span>aprender de tus correcciones</span></li></ul></div></div>
+<p>Un repositorio vacío recibe tres cosas: la regla raíz, plan-feature y reflect. El resto espera a que el código lo pida.</p>
+</div>
+</section>
+<section id="install">
+<div class="wrap">
+<p class="kicker">Instalación</p>
+<h2>Pega una línea <em>en tu agente</em></h2>
+<p class="prompt" id="prompt">Instala la skill repo-agents siguiendo https://github.com/rwxce/agentic-repo-kit/blob/main/INSTALL.md</p>
+<p class="actions"><button type="button" class="cta" data-copy data-done="Copiado">Copia la línea de instalación</button></p>
+<p>Copia una carpeta y no ejecuta ningún script. Después, abre tu repositorio y escribe /repo-agents.</p>
+<div class="faq"><details><summary>¿Va a sobrescribir mi CLAUDE.md?</summary><p>No sin tu sí. Los archivos que ya tienes salen en la propuesta, con lo que pasa con cada uno. Antes te pide que hagas un commit, para que siempre puedas volver atrás.</p></details><details><summary>¿Necesito rulesync?</summary><p>Solo si dos o más herramientas leen los archivos. Con una sola herramienta, te ofrece escribir sus archivos propios. rulesync es un proyecto aparte y solo se instala si estás de acuerdo.</p></details><details><summary>¿Configura hooks, tests o CI?</summary><p>No. Este kit hace dos cosas: propone agentes y skills, y los escribe una sola vez.</p></details></div>
+</div>
+</section>
+</main>
+<footer>
+<div class="wrap"><p>Licencia MIT. Dos skills están adaptadas de addyosmani/agent-skills (MIT). Sin relación con rulesync ni con las herramientas que menciona.</p><p><a href="https://github.com/rwxce/agentic-repo-kit/blob/main/THIRD_PARTY.md">Créditos</a><a href="https://github.com/rwxce/agentic-repo-kit">GitHub</a></p></div>
+</footer>
+<script src="../assets/copy.js"></script>
+</body>
+</html>

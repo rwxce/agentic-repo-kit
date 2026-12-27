@@ -1,0 +1,16 @@
+// TEMPLATE. Keep only the user's tools and delete this line. Check the features of each tool in the docs.
+{
+  "$schema": "https://github.com/dyoshikawa/rulesync/releases/latest/download/config-schema.json",
+  // Edit only .rulesync/, then run the generator. The generated files are committed, never edited by hand.
+  "targets": {
+    "claudecode": ["rules", "subagents", "skills"],
+    "codexcli": ["rules", "subagents", "skills"],
+    "cursor": ["rules", "subagents", "skills"],
+    "opencode": ["rules", "subagents", "skills"]
+  },
+  "outputRoots": ["."],
+  // Never delete files that rulesync did not write.
+  "delete": false,
+  // Keep what people wrote by hand in CLAUDE.md or AGENTS.md, outside the generated block.
+  "preserveUnmanagedRuleContent": true
+}
