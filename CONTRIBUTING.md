@@ -15,8 +15,9 @@ rulesync. A change that adds a third one will probably not be merged.
 | `stage` | the next version, while it is tested |
 | `main` | the last version, tagged; what people install |
 
-`stage` and `main` only move forward to a commit that already passed in the previous branch. Nobody commits to
-them, and a fix also starts in `dev`.
+`stage` takes only a `release/vX.Y.Z` branch with the exact content of `dev`, squashed. `main` takes no pull
+requests: it moves forward to the release that already passed in `stage`, and gets the tag `vX.Y.Z`. A tag
+never moves, and a fix also starts in `dev`.
 
 ## Checks
 

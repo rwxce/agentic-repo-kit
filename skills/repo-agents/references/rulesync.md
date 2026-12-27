@@ -9,7 +9,8 @@ review: read its [documentation](https://rulesync.dyoshikawa.com/) and changelog
 ## When
 
 - Two or more tools, or likely to be: yes.
-- One tool for good: offer its native files. They are simpler.
+- One tool for good: offer its native files. They are simpler. The templates are written for rulesync, so take
+  out `targets`, `root` and `globs`, and move what is under the tool's name (`claudecode:`) one level up.
 
 ## Install
 

@@ -2,7 +2,9 @@
 
 ## Unreleased
 
-First version of this kit.
+## 0.9.0 — 2026-12-27
+
+First version of this kit, before it is public.
 
 - `/repo-agents`: proposes the agents and skills a repository needs, with evidence, and writes them after a
   "go".
