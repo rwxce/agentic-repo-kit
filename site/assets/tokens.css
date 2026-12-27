@@ -1,6 +1,7 @@
 :root {
   --lp-field: #1622ee;
   --lp-field-hot: #2a36ff;
+  --lp-on-field: #fff;
   --lp-on-field-accent: #ffe27a;
   --lp-bg: #fff;
   --lp-soft: #f4f5ff;
@@ -10,6 +11,8 @@
   --lp-body: #4a4e6b;
   --lp-muted: #5a5e7a;
   --lp-accent: #1622ee;
+  --lp-accent-hover: #2a36ff;
+  --lp-on-accent: #fff;
   --lp-line: rgba(22,34,238,0.12);
   --lp-line-soft: rgba(14,17,48,0.08);
   --lp-line-ink: rgba(10,11,16,0.12);
@@ -19,6 +22,7 @@
   --lp-shadow-cta: 0 18px 40px -18px rgba(22,34,238,0.6);
   --lp-shadow-form: 0 20px 50px -18px rgba(22,34,238,0.55);
   --lp-shadow-nav: 0 12px 30px -20px rgba(22,34,238,0.4);
+  --lp-shadow-card: 0 30px 70px -28px rgba(22,34,238,0.5);
   --lp-icon-btn: oklch(0.45 0 0);
   --lp-icon-btn-hover-bg: oklch(0.96 0 0);
   --lp-icon-btn-hover: oklch(0.09 0 0);
