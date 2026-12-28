@@ -26,7 +26,7 @@ function page(lang) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(t.title)} · agentic-repo-kit</title>
+<title>${esc(t.title)} · Agentic Repo Kit</title>
 <meta name="description" content="${esc(t.description)}">
 <meta property="og:type" content="website">
 <meta property="og:title" content="${esc(t.title)}">
@@ -51,7 +51,7 @@ ${Object.keys(text).map((l) => `<link rel="alternate" hreflang="${l}" href="${ur
 <body id="top">
 <header class="bar">
 <nav aria-label="${esc(t.main)}">
-<a class="brand" href="#top"><img src="${base}assets/logo.svg" width="28" height="28" alt=""><span>agentic-repo-kit</span></a>
+<a class="brand" href="#top" aria-label="Agentic Repo Kit"><img src="${base}assets/logo.svg" width="28" height="28" alt=""><span>Agentic Repo Kit</span></a>
 <div class="links">${t.nav.map(([id, label]) => `<a href="#${id}">${esc(label)}</a>`).join('')}</div>
 <div class="langs" role="group" aria-label="${esc(t.lang)}">${['en', 'ca', 'es'].map(link).join('')}</div>
 <a class="gh" href="${REPO}">GitHub</a>
