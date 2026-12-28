@@ -1,5 +1,6 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-font-smoothing: antialiased; }
+html.lenis { scroll-behavior: auto; }
 body { margin: 0; background: var(--lp-bg); color: var(--lp-body); font: 16px/1.6 var(--font-sans); }
 [id] { scroll-margin-top: 88px; }
 a { color: var(--lp-accent); text-underline-offset: 4px; }
