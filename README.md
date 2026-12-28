@@ -1,6 +1,6 @@
 <p align="center"><img src="site/assets/logo.svg" width="96" height="96" alt=""></p>
 
-<h1 align="center">agentic-repo-kit</h1>
+<h1 align="center">Agentic Repo Kit</h1>
 
 <p align="center"><b>Agents and skills for your repository, written once.</b><br>
 <a href="#install">Install</a> · <a href="CHANGELOG.md">Changelog</a> · <a href="LICENSE">MIT License</a></p>
