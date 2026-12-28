@@ -6,7 +6,7 @@
   --lp-bg: #fff;
   --lp-soft: #f3f4f6;
   --lp-card: #fff;
-  --lp-head: #0e1130;
+  --lp-head: #0e0f13;
   --lp-text: #0a0b10;
   --lp-body: #4a4e6b;
   --lp-muted: #5a5e7a;
@@ -14,7 +14,7 @@
   --lp-accent-hover: #2a2d36;
   --lp-on-accent: #c8f53c;
   --lp-line: rgba(14,15,19,0.14);
-  --lp-line-soft: rgba(14,17,48,0.08);
+  --lp-line-soft: rgba(14,15,19,0.08);
   --lp-line-ink: rgba(10,11,16,0.12);
   --lp-nav-bg: rgba(255,255,255,0.9);
   --lp-nav-text: #3a3e5c;
