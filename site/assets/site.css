@@ -4,7 +4,7 @@ body { margin: 0; background: var(--lp-bg); color: var(--lp-body); font: 16px/1.
 [id] { scroll-margin-top: 88px; }
 a { color: var(--lp-accent); text-underline-offset: 4px; }
 :focus-visible { outline: 2px solid var(--lp-accent); outline-offset: 3px; }
-::selection { background: var(--lp-select); color: #fff; }
+::selection { background: var(--lp-select); color: var(--lp-on-accent); }
 .wrap { max-width: 1180px; margin: 0 auto; }
 section { padding: clamp(64px, 9vw, 104px) clamp(1.25rem, 4vw, 2.5rem); }
 h1, h2, h3 { margin: 0; color: var(--lp-head); font-family: var(--font-display); text-wrap: balance; }
@@ -30,14 +30,14 @@ code { font-family: var(--font-mono); font-size: .875em; color: var(--lp-text); 
 .langs a[aria-current] { color: var(--lp-head); text-decoration: underline; }
 .gh, .cta, .second { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; border: 1px solid transparent; border-radius: 999px; font: 500 15px var(--font-sans); text-decoration: none; cursor: pointer; }
 .gh { background: var(--lp-seg-knob); color: #fff; font-size: 14px; }
-.cta { background: var(--lp-accent); color: #fff; box-shadow: var(--lp-shadow-cta); }
-.cta:hover { background: var(--lp-field-hot); }
+.cta { background: var(--lp-accent); color: var(--lp-on-accent); box-shadow: var(--lp-shadow-cta); }
+.cta:hover { background: var(--lp-accent-hover); }
 .second { border-color: var(--lp-line-ink); color: var(--lp-text); }
 .actions { display: flex; flex-wrap: wrap; gap: 12px; margin: 28px 0 0; }
 
 .hero { padding-top: clamp(40px, 6vw, 72px); }
 .two { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); align-items: center; gap: 48px 56px; }
-.chat { margin: 0; overflow: hidden; border: 1px solid var(--lp-line); border-radius: 18px; box-shadow: 0 30px 70px -28px rgba(22, 34, 238, .5); }
+.chat { margin: 0; overflow: hidden; border: 1px solid var(--lp-line); border-radius: 18px; box-shadow: var(--lp-shadow-card); }
 .chat figcaption { padding: 12px 18px; border-bottom: 1px solid var(--lp-line); background: var(--lp-soft); color: var(--lp-muted); font: 13px var(--font-mono); }
 .chat ol { display: flex; flex-direction: column; gap: 10px; margin: 0; padding: 18px; list-style: none; font-size: 15px; line-height: 1.5; }
 .chat .you { align-self: flex-end; max-width: 85%; padding: 8px 15px; border-radius: 16px 16px 4px 16px; background: var(--lp-text); color: #fff; }
@@ -45,8 +45,8 @@ code { font-family: var(--font-mono); font-size: .875em; color: var(--lp-text); 
 .chat .row { display: grid; grid-template-columns: 8.2em 1fr; gap: 2px 12px; padding: 8px 12px; border: 1px solid var(--lp-line); border-radius: 10px; background: var(--lp-soft); }
 .chat .src { grid-column: 2; color: var(--lp-muted); font-size: 12px; overflow-wrap: anywhere; }
 
-.field { background: radial-gradient(ellipse at 78% 12%, var(--lp-field-hot), var(--lp-field) 55%); color: #fff; }
-.field h2, .field .kicker { color: #fff; }
+.field { background: radial-gradient(ellipse at 78% 12%, var(--lp-field-hot), var(--lp-field) 55%); color: var(--lp-on-field); }
+.field h2, .field .kicker { color: var(--lp-on-field); }
 .field em { color: var(--lp-on-field-accent); }
 .soft { background: var(--lp-soft); }
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin: 52px 0 0; padding: 0; list-style: none; }
