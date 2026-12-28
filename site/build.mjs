@@ -45,6 +45,7 @@ ${Object.keys(text).map((l) => `<link rel="alternate" hreflang="${l}" href="${ur
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&amp;display=swap">
 <link rel="stylesheet" href="${base}assets/tokens.css">
+<link rel="stylesheet" href="${base}assets/vendor/lenis.css">
 <link rel="stylesheet" href="${base}assets/site.css">
 </head>
 <body id="top">
@@ -109,6 +110,8 @@ ${heading(t.install)}
 <footer>
 <div class="wrap"><p>${esc(t.credits)}</p><p><a href="${REPO}/blob/main/THIRD_PARTY.md">${esc(t.creditLink)}</a><a href="${REPO}">GitHub</a></p></div>
 </footer>
+<script src="${base}assets/vendor/lenis.min.js"></script>
+<script src="${base}assets/smooth-scroll.js"></script>
 <script src="${base}assets/copy.js"></script>
 </body>
 </html>
