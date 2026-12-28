@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+## 0.10.1 — 2026-12-28
+
+- The website scrolls smoothly, with Lenis. It stays off for people who ask their system for less motion.
+
 ## 0.10.0 — 2026-12-28
 
 First public version. The step that writes the files with rulesync has not been tested from start to finish
