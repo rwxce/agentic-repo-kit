@@ -2,6 +2,13 @@
 
 ## Unreleased
 
+## 0.10.0 — 2026-12-28
+
+First public version. The step that writes the files with rulesync has not been tested from start to finish
+yet; 1.0.0 comes after that test.
+
+- The README and the website say what has not been tested.
+- The rulesync guide says what its dry run does not warn about, and which other options delete files.
 - New colours for the logo, the website and the share images: near black with lime.
 
 ## 0.9.0 — 2026-12-27

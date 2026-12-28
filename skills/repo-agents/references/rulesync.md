@@ -30,8 +30,13 @@ Without a `package.json`, ask: a small private one only for this, or native file
 
 - Use only `generate`, `generate --dry-run` and `generate --check`. They do not need the network.
 - Name each tool under `targets`. No `"*"`, and no `hermesagent`, which can write to the home folder.
+  The same goes for `rulesync.local.jsonc`, which overrides `rulesync.jsonc`. With no tool named, rulesync
+  writes only for `agentsmd`.
+- `targets: ["*"]` at the top of an agent, skill or rule file is fine: it means every tool named in the config.
+  If the user adds a tool later, that file goes to it too.
 - No `--global`, and no output folder outside the repository.
 - No `--delete` or `"delete": true`: it also removes agents and skills that people wrote by hand.
+  No `--retire-targets` either: it deletes files.
 
 ## Files
 
@@ -68,8 +73,9 @@ npx --no -- rulesync generate
 npx --no -- rulesync generate --check     # exit code 1 if the generated files are out of date
 ```
 
-Read the dry run in full. It says which files change, not whether they lose something. So for each existing
-file in it:
+Read the dry run in full. It says "Would write" for a new file and also for one that already exists, so it
+does not warn that a file written by hand will be overwritten. Compare its list with the files that git
+tracks. For each one that already exists:
 
 1. Keep a copy in a new temporary folder outside the repository.
 2. Generate, and compare the result with the copy, line by line.
