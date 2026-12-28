@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- New colours for the logo, the website and the share images: near black with lime.
+
 ## 0.9.0 — 2026-12-27
 
 First version of this kit, before it is public.
