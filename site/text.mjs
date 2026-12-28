@@ -37,6 +37,7 @@ export default {
     installP: 'It copies one folder and runs no script. Then open your repository and type /repo-agents.',
     faq: [
       ['Will it overwrite my CLAUDE.md?', 'Not without your yes. The files you already have go into the proposal, with what happens to each one. It asks you to commit them first, so that you can always go back.'],
+      ['Is it finished?', 'Not yet. This is an early version: the step that writes the files with rulesync has not been tested from start to finish. Commit your work first, and read the changes before you keep them.'],
       ['Do I need rulesync?', 'Only if two or more tools read the files. With a single tool it offers to write that tool’s own files. rulesync is a separate project, and it is installed only if you agree.'],
       ['Does it set up hooks, tests or CI?', 'No. This kit does two things: it proposes agents and skills, and it writes them once.'],
     ],
@@ -80,6 +81,7 @@ export default {
     installP: 'Copia una carpeta i no executa cap script. Després, obre el teu repositori i escriu /repo-agents.',
     faq: [
       ['Em sobreescriurà el CLAUDE.md?', 'No sense el teu sí. Els fitxers que ja tens surten a la proposta, amb què passa amb cadascun. Abans et demana que en facis un commit, perquè sempre puguis tornar enrere.'],
+      ['Està acabat?', 'Encara no. És una versió inicial: el pas que escriu els fitxers amb rulesync no s’ha provat de cap a cap. Fes abans un commit de la teva feina i llegeix els canvis abans de quedar-te’ls.'],
       ['Necessito rulesync?', 'Només si dues eines o més llegeixen els fitxers. Amb una sola eina, t’ofereix escriure’n els fitxers propis. rulesync és un projecte a part i només s’instal·la si hi estàs d’acord.'],
       ['Configura hooks, tests o CI?', 'No. Aquest kit fa dues coses: proposa agents i skills, i els escriu un sol cop.'],
     ],
@@ -123,6 +125,7 @@ export default {
     installP: 'Copia una carpeta y no ejecuta ningún script. Después, abre tu repositorio y escribe /repo-agents.',
     faq: [
       ['¿Va a sobrescribir mi CLAUDE.md?', 'No sin tu sí. Los archivos que ya tienes salen en la propuesta, con lo que pasa con cada uno. Antes te pide que hagas un commit, para que siempre puedas volver atrás.'],
+      ['¿Está terminado?', 'Todavía no. Es una versión inicial: el paso que escribe los archivos con rulesync no se ha probado de principio a fin. Haz antes un commit de tu trabajo y lee los cambios antes de quedártelos.'],
       ['¿Necesito rulesync?', 'Solo si dos o más herramientas leen los archivos. Con una sola herramienta, te ofrece escribir sus archivos propios. rulesync es un proyecto aparte y solo se instala si estás de acuerdo.'],
       ['¿Configura hooks, tests o CI?', 'No. Este kit hace dos cosas: propone agentes y skills, y los escribe una sola vez.'],
     ],

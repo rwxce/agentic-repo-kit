@@ -16,8 +16,12 @@ It asks first, and writes nothing until you say "go". It never replaces an agent
 have without your yes.
 
 > [!NOTE]
-> This is a separate, smaller kit that starts at 1.0. It is not a new version of anything that was
-> published under this name before, and it does not set up hooks, tests, CI or servers.
+> This is a separate, smaller kit. It is not a new version of anything that was published under this name
+> before, and it does not set up hooks, tests, CI or servers.
+
+> [!WARNING]
+> Early version. The step that writes the files with rulesync has not been tested from start to finish yet.
+> Commit your work first, and read the changes before you keep them. Version 1.0.0 comes after that test.
 
 ## Why
 
