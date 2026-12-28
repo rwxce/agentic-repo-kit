@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.10.2 — 2026-12-28
+
+- The website, the share images and the README write the name in words: Agentic Repo Kit. Links, commands and
+  the repository keep `agentic-repo-kit`.
+
 ## 0.10.1 — 2026-12-28
 
 - The website scrolls smoothly, with Lenis. It stays off for people who ask their system for less motion.
