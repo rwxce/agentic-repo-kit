@@ -88,3 +88,13 @@ test('the website says the same in the three languages and is up to date', () =>
   }
   execFileSync(process.execPath, [path.join(ROOT, 'site/build.mjs'), '--check'])
 })
+
+test('the website looks for the language before it paints, and GitHub opens in a new tab', () => {
+  for (const page of ['index.html', 'ca/index.html', 'es/index.html']) {
+    const html = fs.readFileSync(path.join(ROOT, 'site', page), 'utf8')
+    assert.match(html.split('rel="stylesheet"')[0], /<script src="(\.\.\/)?language-entry\.js"><\/script>/, page)
+    const links = html.match(/<a [^>]*href="https:\/\/github\.com\/[^>]*>/g)
+    assert.ok(links.length)
+    for (const link of links) assert.match(link, /target="_blank" rel="noopener"/, `${page}: ${link}`)
+  }
+})
