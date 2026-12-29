@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+## 0.10.3 — 2026-12-29
+
 - The website opens in the first language of the visitor's browser that it has: Catalan, Spanish or English. The
   language chosen in the bar wins and is remembered, and `/ca/` and `/es/` always stay.
 - The website's links to GitHub open in a new tab.
