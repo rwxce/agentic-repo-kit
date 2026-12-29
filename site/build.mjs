@@ -20,7 +20,7 @@ function page(lang) {
     ? `<li class="row"><code>${esc(a)}</code><span>${esc(b)}</span><code class="src">${esc(c)}</code></li>`
     : `<li class="${who}">${esc(a)}</li>`).join('\n')
   const list = (items) => `<ul>${items.map(([n, d]) => `<li><code>${esc(n)}</code><span>${esc(d)}</span></li>`).join('')}</ul>`
-  const link = (code) => `<a href="${base}${code === 'en' ? (base ? '' : './') : `${code}/`}" hreflang="${code}" lang="${code}"${code === lang ? ' aria-current="page"' : ''}>${code.toUpperCase()}</a>`
+  const link = (code) => `<a href="${base}${code === 'en' ? (base ? '' : './') : `${code}/`}" hreflang="${code}" lang="${code}" data-lang="${code}"${code === lang ? ' aria-current="page"' : ''}>${code.toUpperCase()}</a>`
   return `<!doctype html>
 <html lang="${lang}">
 <head>
@@ -41,6 +41,7 @@ function page(lang) {
 <link rel="canonical" href="${url(lang)}">
 ${Object.keys(text).map((l) => `<link rel="alternate" hreflang="${l}" href="${url(l)}">`).join('\n')}
 <link rel="alternate" hreflang="x-default" href="${SITE}">
+<script src="${base}language-entry.js"></script>
 <link rel="icon" type="image/svg+xml" href="${base}favicon.svg">
 <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
 <link rel="stylesheet" href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&amp;display=swap">
@@ -54,7 +55,7 @@ ${Object.keys(text).map((l) => `<link rel="alternate" hreflang="${l}" href="${ur
 <a class="brand" href="#top" aria-label="Agentic Repo Kit"><img src="${base}assets/logo.svg" width="28" height="28" alt=""><span>Agentic Repo Kit</span></a>
 <div class="links">${t.nav.map(([id, label]) => `<a href="#${id}">${esc(label)}</a>`).join('')}</div>
 <div class="langs" role="group" aria-label="${esc(t.lang)}">${['en', 'ca', 'es'].map(link).join('')}</div>
-<a class="gh" href="${REPO}">GitHub</a>
+<a class="gh" href="${REPO}" target="_blank" rel="noopener">GitHub</a>
 </nav>
 </header>
 <main>
@@ -64,7 +65,7 @@ ${Object.keys(text).map((l) => `<link rel="alternate" hreflang="${l}" href="${ur
 <p class="kicker">/repo-agents</p>
 ${heading(t.h1, 'h1')}
 <p class="lead">${esc(t.lead)}</p>
-<p class="actions">${copy}<a class="second" href="${REPO}">${esc(t.github)}</a></p>
+<p class="actions">${copy}<a class="second" href="${REPO}" target="_blank" rel="noopener">${esc(t.github)}</a></p>
 </div>
 <figure class="chat">
 <figcaption>${esc(t.chatTitle)}</figcaption>
@@ -108,7 +109,7 @@ ${heading(t.install)}
 </section>
 </main>
 <footer>
-<div class="wrap"><p>${esc(t.credits)}</p><p><a href="${REPO}/blob/main/THIRD_PARTY.md">${esc(t.creditLink)}</a><a href="${REPO}">GitHub</a></p></div>
+<div class="wrap"><p>${esc(t.credits)}</p><p><a href="${REPO}/blob/main/THIRD_PARTY.md" target="_blank" rel="noopener">${esc(t.creditLink)}</a><a href="${REPO}" target="_blank" rel="noopener">GitHub</a></p></div>
 </footer>
 <script src="${base}assets/vendor/lenis.min.js"></script>
 <script src="${base}assets/smooth-scroll.js"></script>
